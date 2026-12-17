@@ -2,7 +2,13 @@
   "*": {
     "Releases": [
       "rk3576-trixie",
-      "rk3576-trixie-test"
+      "rk3576-trixie-test",
+      "rk3582-trixie",
+      "rk3582-trixie-test",
+      "rk3588-trixie",
+      "rk3588-trixie-test",
+      "rk3588s2-trixie",
+      "rk3588s2-trixie-test"
     ]
   },
   "camera_engine_rkaiq_rk3562_arm64.deb": {
@@ -25,6 +31,12 @@
   },
   "camera_engine_rkaiq_rk3588_arm64.deb": {
     "Releases": [
+      "rk3582-trixie",
+      "rk3582-trixie-test",
+      "rk3588-trixie",
+      "rk3588-trixie-test",
+      "rk3588s2-trixie",
+      "rk3588s2-trixie-test"
     ]
   },
   "camera_engine_rkisp_v2.3.0_arm64.deb": {
