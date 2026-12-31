@@ -41,5 +41,6 @@ build-deb: $(SRC-DEB)
 	if [ $(shell readlink "$^") = "linux-6.12-stan-rkr1" ]; then \
 		rm -rf "$^/packages/arm64/libdrm"; \
 	fi
+	find src/packages/arm64 -name "*.deb" -exec cp {} ../ \;
 
 pre_build: build-deb build-man
